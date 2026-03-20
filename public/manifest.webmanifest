@@ -1,0 +1,17 @@
+{
+  "name": "本地资产计算",
+  "short_name": "资产计算",
+  "description": "本地保存的资产记录、估值和图片管理工具。",
+  "display": "standalone",
+  "start_url": ".",
+  "background_color": "#fffdfa",
+  "theme_color": "#fffdfa",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

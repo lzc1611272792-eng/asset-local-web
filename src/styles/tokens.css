@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  --color-primary: #223a5e;
+  --color-primary-soft: #4f6f9d;
+  --color-secondary: #f1f4fa;
+  --color-accent: #fff1e5;
+  --color-surface: #fffdfa;
+  --color-card: #ffffff;
+  --color-text: #243041;
+  --color-text-muted: #6f7a8c;
+  --color-border: rgba(34, 58, 94, 0.12);
+  --color-soft-fill: rgba(34, 58, 94, 0.06);
+  --color-overlay: rgba(21, 27, 39, 0.22);
+  --color-danger: #c56f63;
+  --shadow-soft: 0 16px 36px rgba(34, 58, 94, 0.1);
+  --radius-lg: 1.5rem;
+  --radius-md: 1rem;
+  --font-sans: "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+}
